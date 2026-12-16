@@ -1,0 +1,4 @@
+{"test_id":"test-001","decision":"exclude","reason_code":"reviewed-copy"}
+{"test_id":"test-002","decision":"exclude","reason_code":"reviewed-paraphrase"}
+{"test_id":"test-003","decision":"keep","reason_code":"boilerplate-only"}
+{"test_id":"test-004","decision":"keep","reason_code":"source-has-different-content"}

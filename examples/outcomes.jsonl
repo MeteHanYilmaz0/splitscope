@@ -1,0 +1,6 @@
+{"test_id":"test-001","task":"synthetic-labels","model":"demo-model","model_version":"fixture-v1","correct":true}
+{"test_id":"test-002","task":"synthetic-labels","model":"demo-model","model_version":"fixture-v1","correct":true}
+{"test_id":"test-003","task":"synthetic-labels","model":"demo-model","model_version":"fixture-v1","correct":true}
+{"test_id":"test-004","task":"synthetic-labels","model":"demo-model","model_version":"fixture-v1","correct":true}
+{"test_id":"test-005","task":"synthetic-labels","model":"demo-model","model_version":"fixture-v1","correct":false}
+{"test_id":"test-006","task":"synthetic-labels","model":"demo-model","model_version":"fixture-v1","correct":false}
